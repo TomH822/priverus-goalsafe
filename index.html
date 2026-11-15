@@ -1,16 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SaveSure • Priverus</title>
-    
-    <!-- Instant redirect -->
-    <meta http-equiv="refresh" content="0; url=/savesure/">
-    <script>
-        window.location.replace("/savesure/");
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priverus • Private, deliberate iPhone apps</title>
+  <meta name="description" content="Priverus makes private, manual-entry iPhone apps. No accounts, no bank connections. Home of SaveSure.">
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="bg-zinc-950 text-zinc-100 antialiased">
+  <main class="min-h-screen">
+    <header class="max-w-5xl mx-auto px-6 py-8 flex items-center justify-between">
+      <a href="/" class="text-2xl font-semibold tracking-tight">Priverus</a>
+      <nav class="flex gap-6 text-sm text-zinc-300">
+        <a href="#apps" class="hover:text-white">Apps</a>
+        <a href="mailto:support@priverus.ai" class="hover:text-white">Contact</a>
+      </nav>
+    </header>
+
+    <section class="max-w-5xl mx-auto px-6 py-16">
+      <p class="text-sm uppercase tracking-[0.25em] text-emerald-400 mb-6">Privacy-first apps</p>
+      <h1 class="text-5xl md:text-6xl font-semibold tracking-tight leading-tight mb-8">
+        Useful apps that keep<br class="hidden md:block"> your information yours.
+      </h1>
+      <p class="text-xl text-zinc-300 max-w-3xl leading-relaxed">
+        Priverus makes iPhone apps for people who want clear, deliberate control of their own affairs. What you enter stays on your iPhone. No accounts to create, and no bank connections.
+      </p>
+    </section>
+
+    <section id="apps" class="border-t border-zinc-800">
+      <div class="max-w-5xl mx-auto px-6 py-14">
+        <h2 class="text-3xl font-semibold tracking-tight mb-8">Our apps</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="rounded-2xl border border-zinc-800 p-6">
+            <h3 class="text-2xl font-semibold mb-2"><a href="/savesure/" class="hover:text-emerald-400">SaveSure</a></h3>
+            <p class="text-zinc-400 leading-relaxed mb-5">
+              Future-aware savings planning. Work out one steady deposit for your known future expenses and see whether your savings plan is on track.
+            </p>
+            <div class="flex flex-wrap gap-4 text-sm">
+              <a href="/savesure/" class="text-emerald-400 hover:text-emerald-300">Learn more</a>
+              <a href="/savesure/privacy/" class="text-zinc-300 hover:text-white">Privacy</a>
+              <a href="/savesure/support/" class="text-zinc-300 hover:text-white">Support</a>
+            </div>
+          </div>
+          <!-- Add the next app's card here, e.g. CheckSure, with links to /checksure/, /checksure/privacy/ and /checksure/support/ -->
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-zinc-800">
+      <div class="max-w-5xl mx-auto px-6 py-10 text-sm text-zinc-500 flex flex-col md:flex-row gap-3 md:justify-between">
+        <p>© 2026 Priverus</p>
+        <p>Questions? <a href="mailto:support@priverus.ai" class="text-zinc-300 hover:text-white">support@priverus.ai</a></p>
+      </div>
+    </footer>
+  </main>
 </body>
 </html>
